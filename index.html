@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Brasa & Mar — Restaurante Premium no Rio de Janeiro. Carnes nobres, frutos do mar, drinques autorais e uma experiência gastronômica inesquecível." />
+  <meta name="keywords" content="restaurante rio de janeiro, churrasco premium, frutos do mar, jantar romântico, restaurante gourmet, brasa e mar" />
+  <meta property="og:title" content="Brasa & Mar — Gastronomia de Excelência" />
+  <meta property="og:description" content="Uma experiência gastronômica inesquecível no coração do Rio de Janeiro." />
+  <meta property="og:type" content="restaurant" />
+  <title>Brasa & Mar — Gastronomia de Excelência</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <nav class="navbar__inner">
+      <a href="#" class="navbar__logo" aria-label="Brasa e Mar — Início">
+        <span class="logo__icon" aria-hidden="true">✦</span>
+        <div class="logo__wordmark">
+          <span class="logo__primary">Brasa <em>&amp;</em> Mar</span>
+          <span class="logo__sub">Rio de Janeiro</span>
+        </div>
+      </a>
+
+      <ul class="navbar__links" id="navLinks" role="navigation" aria-label="Menu principal">
+        <li><a href="#pratos" class="nav__link">Pratos</a></li>
+        <li><a href="#sobre" class="nav__link">Sobre</a></li>
+        <li><a href="#cardapio" class="nav__link">Cardápio</a></li>
+        <li><a href="#galeria" class="nav__link">Galeria</a></li>
+        <li><a href="#localizacao" class="nav__link">Localização</a></li>
+      </ul>
+
+      <div class="navbar__cta">
+        <a href="#reserva" class="btn btn--outline-light">Reservar Mesa</a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer" id="drawer" role="dialog" aria-label="Menu mobile">
+    <ul class="drawer__links">
+      <li><a href="#pratos" class="drawer__link">Pratos</a></li>
+      <li><a href="#sobre" class="drawer__link">Sobre</a></li>
+      <li><a href="#cardapio" class="drawer__link">Cardápio</a></li>
+      <li><a href="#galeria" class="drawer__link">Galeria</a></li>
+      <li><a href="#localizacao" class="drawer__link">Localização</a></li>
+      <li><a href="#reserva" class="btn btn--gold drawer__cta">Reservar Mesa</a></li>
+    </ul>
+  </div>
+  <div class="drawer__backdrop" id="drawerBackdrop"></div>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio" aria-label="Seção principal">
+
+      <!-- Cinematic background layers -->
+      <div class="hero__bg" aria-hidden="true">
+
+        <!-- Foundation — rich warm black -->
+        <div class="hero__layer hero__layer--base"></div>
+
+        <!-- Breathing warm light — primary atmosphere -->
+        <div class="hero__layer hero__layer--warm"></div>
+
+        <!-- Directional spotlight from upper right — restaurant ambiance -->
+        <div class="hero__layer hero__layer--spotlight"></div>
+
+        <!-- Live ember glow at the base — the grill -->
+        <div class="hero__layer hero__layer--embers"></div>
+
+        <!-- Cinematic vignette -->
+        <div class="hero__layer hero__layer--vignette"></div>
+
+        <!-- Analog film grain -->
+        <div class="hero__layer hero__layer--grain"></div>
+
+        <!-- Abstract ring composition — right side -->
+        <div class="hero__plate-art">
+          <div class="plate-ring plate-ring--1"></div>
+          <div class="plate-ring plate-ring--2"></div>
+          <div class="plate-ring plate-ring--3"></div>
+          <div class="plate-ring plate-ring--4"></div>
+          <div class="plate-accent"></div>
+          <svg class="plate-flame" viewBox="0 0 80 120" fill="none" aria-hidden="true">
+            <path d="M40 110 C40 110 10 85 15 55 C18 35 30 28 30 28 C28 42 35 48 35 48 C35 48 25 30 40 10 C40 10 38 35 50 42 C55 45 62 38 62 28 C70 45 65 70 55 82 C48 92 40 110 40 110Z" fill="url(#flameGrad)" opacity="0.92"/>
+            <defs>
+              <linearGradient id="flameGrad" x1="20" y1="10" x2="60" y2="110" gradientUnits="userSpaceOnUse">
+                <stop offset="0%"   stop-color="#FFD060"/>
+                <stop offset="28%"  stop-color="#E8A820"/>
+                <stop offset="58%"  stop-color="#8B5E3C"/>
+                <stop offset="100%" stop-color="#6B1E1E" stop-opacity="0.2"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="plate-glow-halo"></div>
+        </div>
+
+        <!-- Cinematic frame corners -->
+        <div class="hero__corners" aria-hidden="true">
+          <span class="hero__corner hero__corner--tl"></span>
+          <span class="hero__corner hero__corner--tr"></span>
+          <span class="hero__corner hero__corner--bl"></span>
+          <span class="hero__corner hero__corner--br"></span>
+        </div>
+
+        <!-- Live ember sparks rising from the grill -->
+        <div class="hero__sparks" aria-hidden="true">
+          <span class="spark" style="--x:7%;  --dur:5.4s; --delay:0s;   --w:2px;   --drift:14px"></span>
+          <span class="spark" style="--x:17%; --dur:4.2s; --delay:1.8s; --w:2.5px; --drift:-10px"></span>
+          <span class="spark" style="--x:29%; --dur:6.3s; --delay:0.5s; --w:1.5px; --drift:20px"></span>
+          <span class="spark" style="--x:41%; --dur:5.1s; --delay:2.4s; --w:2px;   --drift:-16px"></span>
+          <span class="spark" style="--x:54%; --dur:4.7s; --delay:0.2s; --w:3px;   --drift:8px"></span>
+          <span class="spark" style="--x:66%; --dur:5.9s; --delay:1.5s; --w:1.5px; --drift:-12px"></span>
+          <span class="spark" style="--x:77%; --dur:4.4s; --delay:3.2s; --w:2px;   --drift:18px"></span>
+          <span class="spark" style="--x:86%; --dur:7.1s; --delay:0.9s; --w:1px;   --drift:-8px"></span>
+          <span class="spark" style="--x:93%; --dur:5.2s; --delay:2.7s; --w:2.5px; --drift:10px"></span>
+        </div>
+
+      </div>
+
+      <div class="hero__content">
+        <!-- Eyebrow -->
+        <div class="hero__eyebrow reveal-fade">
+          <span class="eyebrow__dash"></span>
+          <span>Rio de Janeiro · Desde 2012</span>
+          <span class="eyebrow__dash"></span>
+        </div>
+
+        <h1 class="hero__title reveal-fade delay-1">
+          Uma Experiência<br/>
+          <em>Gastronômica</em><br/>
+          Inesquecível
+        </h1>
+
+        <p class="hero__sub reveal-fade delay-2">
+          Onde o fogo da brasa encontra a frescura do mar. Ingredientes nobres, técnicas refinadas e um ambiente que transforma cada refeição em memória.
+        </p>
+
+        <div class="hero__actions reveal-fade delay-3">
+          <a href="#reserva" class="btn btn--gold">
+            <span>Reservar Mesa</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#cardapio" class="btn btn--ghost">Ver Cardápio</a>
+        </div>
+
+        <!-- Floating info cards -->
+        <div class="hero__badges reveal-fade delay-4" aria-hidden="true">
+          <div class="hero-badge">
+            <span class="hero-badge__num">12</span>
+            <span class="hero-badge__label">Anos de história</span>
+          </div>
+          <div class="hero-badge__sep"></div>
+          <div class="hero-badge">
+            <span class="hero-badge__num">4.9★</span>
+            <span class="hero-badge__label">Google Reviews</span>
+          </div>
+          <div class="hero-badge__sep"></div>
+          <div class="hero-badge">
+            <span class="hero-badge__num">Chef</span>
+            <span class="hero-badge__label">Premiado</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-cue" aria-label="Role para descobrir">
+        <div class="scroll-cue__track">
+          <div class="scroll-cue__bead"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SIGNATURE DISHES ===== -->
+    <section class="dishes" id="pratos" aria-labelledby="dishes-heading">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Assinaturas da Casa</p>
+          <h2 class="section-title" id="dishes-heading">
+            Criações que<br/><em>definem nossa alma</em>
+          </h2>
+          <p class="section-sub">Cada prato é composto com ingredientes selecionados e preparo artesanal que honra a tradição e abraça a vanguarda.</p>
+        </header>
+
+        <div class="dishes__grid">
+
+          <!-- Card 1 — Picanha Wagyu -->
+          <article class="dish-card dish-card--large reveal-up delay-1">
+            <div class="dish-card__visual dish-visual--brasa" aria-hidden="true">
+              <div class="dv__glow"></div>
+              <div class="dv__plate">
+                <div class="dv__steak"></div>
+                <div class="dv__garnish dv__garnish--1"></div>
+                <div class="dv__garnish dv__garnish--2"></div>
+                <div class="dv__sauce"></div>
+              </div>
+              <div class="dv__smoke dv__smoke--1"></div>
+              <div class="dv__smoke dv__smoke--2"></div>
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="dish-card__cat">Carnes</span>
+                <span class="dish-card__price">R$ 198</span>
+              </div>
+              <h3 class="dish-card__name">Picanha Wagyu</h3>
+              <p class="dish-card__desc">Picanha A5 japonesa grelhada na brasa de carvão premium, com manteiga de ervas e flor de sal do Himalaia.</p>
+              <div class="dish-card__footer">
+                <span class="dish-tag">Assinatura</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 — Lagosta -->
+          <article class="dish-card reveal-up delay-2">
+            <div class="dish-card__visual dish-visual--mar" aria-hidden="true">
+              <div class="dv__glow dv__glow--blue"></div>
+              <div class="dv__plate">
+                <div class="dv__lobster"></div>
+                <div class="dv__lemon"></div>
+                <div class="dv__herb"></div>
+              </div>
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="dish-card__cat">Frutos do Mar</span>
+                <span class="dish-card__price">R$ 245</span>
+              </div>
+              <h3 class="dish-card__name">Meia Lagosta Grelhada</h3>
+              <p class="dish-card__desc">Lagosta fresca grelhada com azeite trufado, alho negro e redução de vinho branco.</p>
+            </div>
+          </article>
+
+          <!-- Card 3 — Massa -->
+          <article class="dish-card reveal-up delay-3">
+            <div class="dish-card__visual dish-visual--pasta" aria-hidden="true">
+              <div class="dv__glow dv__glow--amber"></div>
+              <div class="dv__plate">
+                <div class="dv__pasta"></div>
+                <div class="dv__pasta-top"></div>
+              </div>
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="dish-card__cat">Massas</span>
+                <span class="dish-card__price">R$ 89</span>
+              </div>
+              <h3 class="dish-card__name">Tagliolini di Mare</h3>
+              <p class="dish-card__desc">Massa fresca artesanal com mix de frutos do mar, bisque de lagostim e caviar de limão-siciliano.</p>
+            </div>
+          </article>
+
+          <!-- Card 4 — Dessert -->
+          <article class="dish-card reveal-up delay-1">
+            <div class="dish-card__visual dish-visual--dessert" aria-hidden="true">
+              <div class="dv__glow dv__glow--rose"></div>
+              <div class="dv__plate">
+                <div class="dv__cake"></div>
+                <div class="dv__berry dv__berry--1"></div>
+                <div class="dv__berry dv__berry--2"></div>
+                <div class="dv__drizzle"></div>
+              </div>
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="dish-card__cat">Sobremesas</span>
+                <span class="dish-card__price">R$ 52</span>
+              </div>
+              <h3 class="dish-card__name">Soufflé de Chocolate</h3>
+              <p class="dish-card__desc">Soufflé de chocolate 70% cacau com coulis de framboesa e sorvete de baunilha de Madagascar.</p>
+            </div>
+          </article>
+
+          <!-- Card 5 — Cocktail -->
+          <article class="dish-card reveal-up delay-2">
+            <div class="dish-card__visual dish-visual--cocktail" aria-hidden="true">
+              <div class="dv__glow dv__glow--gold"></div>
+              <div class="dv__glass">
+                <div class="dv__liquid"></div>
+                <div class="dv__rim"></div>
+                <div class="dv__straw"></div>
+              </div>
+              <div class="dv__bubble dv__bubble--1"></div>
+              <div class="dv__bubble dv__bubble--2"></div>
+              <div class="dv__bubble dv__bubble--3"></div>
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="dish-card__cat">Drinks</span>
+                <span class="dish-card__price">R$ 68</span>
+              </div>
+              <h3 class="dish-card__name">Brasa Sour</h3>
+              <p class="dish-card__desc">Whisky defumado, mel de jataí, limão tahiti, clara de ovo e bitters de laranja. Complexo e memorável.</p>
+              <div class="dish-card__footer">
+                <span class="dish-tag">Exclusivo</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 — Entrada -->
+          <article class="dish-card reveal-up delay-3">
+            <div class="dish-card__visual dish-visual--entrada" aria-hidden="true">
+              <div class="dv__glow dv__glow--green"></div>
+              <div class="dv__plate">
+                <div class="dv__tart"></div>
+                <div class="dv__microgreens"></div>
+                <div class="dv__dots"></div>
+              </div>
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="dish-card__cat">Entradas</span>
+                <span class="dish-card__price">R$ 76</span>
+              </div>
+              <h3 class="dish-card__name">Tartar de Atum</h3>
+              <p class="dish-card__desc">Atum bluefin, abacate cremoso, ponzu cítrico, gergelim negro e chips de taro crocantes.</p>
+            </div>
+          </article>
+
+        </div><!-- /.dishes__grid -->
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="sobre" aria-labelledby="about-heading">
+      <div class="container about__grid">
+
+        <!-- Left Visual -->
+        <div class="about__visual reveal-left">
+          <div class="about__img-wrap">
+            <div class="about__img-art">
+              <div class="about-art__bg"></div>
+              <div class="about-art__inner">
+                <div class="about-art__table"></div>
+                <div class="about-art__candle">
+                  <div class="about-art__flame"></div>
+                </div>
+                <div class="about-art__wine"></div>
+                <div class="about-art__plate"></div>
+              </div>
+            </div>
+          </div>
+          <div class="about__badge floating-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            <span>Desde 2012 proporcionando<br/>experiências memoráveis</span>
+          </div>
+          <div class="about__deco-line" aria-hidden="true"></div>
+        </div>
+
+        <!-- Right Content -->
+        <div class="about__content reveal-right">
+          <p class="eyebrow">Nossa História</p>
+          <h2 class="section-title" id="about-heading">
+            Nascemos da paixão<br/><em>pela mesa farta</em>
+          </h2>
+
+          <div class="about__text">
+            <p>
+              Em 2012, o chef Rafael Andrade trouxe de suas viagens pela Europa e Japão uma visão única: unir a contundência das brasas brasileiras com a delicadeza dos frutos do mar da costa carioca. O resultado foi o Brasa & Mar — não apenas um restaurante, mas uma filosofia de hospitalidade.
+            </p>
+            <p>
+              Cada ingrediente é cuidadosamente selecionado junto a produtores locais e fornecedores internacionais de excelência. Nossas carnes vêm de fazendas certificadas; nossos frutos do mar chegam frescos diariamente do litoral fluminense.
+            </p>
+            <p>
+              O ambiente foi concebido pelo escritório carioca Studio Forma para criar aquele equilíbrio raro entre sofisticação e acolhimento — onde uma proposta de negócios e uma declaração de amor encontram o mesmo cenário perfeito.
+            </p>
+          </div>
+
+          <div class="about__signature">
+            <div class="signature__bar"></div>
+            <div>
+              <strong>Chef Rafael Andrade</strong>
+              <span>Fundador &amp; Chef Executivo</span>
+            </div>
+          </div>
+
+          <div class="about__pillars">
+            <div class="pillar">
+              <span class="pillar__num">01</span>
+              <span class="pillar__text">Ingredientes de origem rastreável</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar__num">02</span>
+              <span class="pillar__text">Menu sazonal atualizado mensalmente</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar__num">03</span>
+              <span class="pillar__text">Equipe de sommelier certificada</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== MENU PREVIEW ===== -->
+    <section class="menu-section" id="cardapio" aria-labelledby="menu-heading">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Cardápio</p>
+          <h2 class="section-title" id="menu-heading">
+            Uma curadoria<br/><em>para todos os momentos</em>
+          </h2>
+        </header>
+
+        <!-- Category Tabs -->
+        <div class="menu__tabs" role="tablist" aria-label="Categorias do cardápio">
+          <button class="menu__tab active" role="tab" aria-selected="true"  data-cat="entradas"   aria-controls="menu-panel">Entradas</button>
+          <button class="menu__tab"        role="tab" aria-selected="false" data-cat="carnes"     aria-controls="menu-panel">Carnes</button>
+          <button class="menu__tab"        role="tab" aria-selected="false" data-cat="frutos"     aria-controls="menu-panel">Frutos do Mar</button>
+          <button class="menu__tab"        role="tab" aria-selected="false" data-cat="massas"     aria-controls="menu-panel">Massas</button>
+          <button class="menu__tab"        role="tab" aria-selected="false" data-cat="sobremesas" aria-controls="menu-panel">Sobremesas</button>
+          <button class="menu__tab"        role="tab" aria-selected="false" data-cat="drinks"     aria-controls="menu-panel">Drinks</button>
+        </div>
+
+        <!-- Tab indicator -->
+        <div class="menu__tab-indicator" id="tabIndicator" aria-hidden="true"></div>
+
+        <!-- Menu panels -->
+        <div class="menu__panel" id="menu-panel" role="tabpanel">
+
+          <!-- Entradas -->
+          <div class="menu__cat" data-panel="entradas">
+            <div class="menu-list">
+              <div class="menu-item reveal-up"><div class="menu-item__left"><h4>Tartar de Atum com Abacate</h4><p>Atum bluefin, abacate, ponzu, gergelim negro, chips de taro</p></div><span class="menu-item__price">R$ 76</span></div>
+              <div class="menu-item reveal-up delay-1"><div class="menu-item__left"><h4>Ceviche da Casa</h4><p>Peixe branco fresco, leite de tigre, coentro, cebola roxa, cancha</p></div><span class="menu-item__price">R$ 64</span></div>
+              <div class="menu-item reveal-up delay-2"><div class="menu-item__left"><h4>Burrata Italiana</h4><p>Burrata fresca, tomate heirloom, pesto de manjericão, flor de sal</p></div><span class="menu-item__price">R$ 58</span></div>
+              <div class="menu-item reveal-up delay-3"><div class="menu-item__left"><h4>Vieiras Grelhadas</h4><p>Vieiras frescas, purê de couve-flor trufado, bacon crocante</p></div><span class="menu-item__price">R$ 98</span></div>
+            </div>
+          </div>
+
+          <!-- Carnes -->
+          <div class="menu__cat hidden" data-panel="carnes">
+            <div class="menu-list">
+              <div class="menu-item reveal-up"><div class="menu-item__left"><h4>Picanha Wagyu A5</h4><p>Grelhada na brasa, manteiga de ervas, flor de sal do Himalaia</p></div><span class="menu-item__price">R$ 198</span></div>
+              <div class="menu-item reveal-up delay-1"><div class="menu-item__left"><h4>Côte de Bœuf</h4><p>500g, maturada 45 dias, molho béarnaise, batatas rústicas</p></div><span class="menu-item__price">R$ 178</span></div>
+              <div class="menu-item reveal-up delay-2"><div class="menu-item__left"><h4>Cordeiro da Patagônia</h4><p>Carré de cordeiro, chimichurri negro, quinoa andina</p></div><span class="menu-item__price">R$ 165</span></div>
+              <div class="menu-item reveal-up delay-3"><div class="menu-item__left"><h4>Filé Mignon Black Angus</h4><p>Medalha grelhada, molho de porcini, purê de batata-doce</p></div><span class="menu-item__price">R$ 142</span></div>
+            </div>
+          </div>
+
+          <!-- Frutos do Mar -->
+          <div class="menu__cat hidden" data-panel="frutos">
+            <div class="menu-list">
+              <div class="menu-item reveal-up"><div class="menu-item__left"><h4>Meia Lagosta Grelhada</h4><p>Azeite trufado, alho negro, redução de vinho branco</p></div><span class="menu-item__price">R$ 245</span></div>
+              <div class="menu-item reveal-up delay-1"><div class="menu-item__left"><h4>Salmão Selvagem do Alasca</h4><p>Glacê de missô, edamame, arroz de algas</p></div><span class="menu-item__price">R$ 128</span></div>
+              <div class="menu-item reveal-up delay-2"><div class="menu-item__left"><h4>Caldeirada do Mar</h4><p>Camarão, polvo, mexilhão, peixe branco, caldo açafrão</p></div><span class="menu-item__price">R$ 148</span></div>
+              <div class="menu-item reveal-up delay-3"><div class="menu-item__left"><h4>Polvo à Lagareiro</h4><p>Polvo português, azeite extra virgem, batatas ao murro, azeitonas</p></div><span class="menu-item__price">R$ 138</span></div>
+            </div>
+          </div>
+
+          <!-- Massas -->
+          <div class="menu__cat hidden" data-panel="massas">
+            <div class="menu-list">
+              <div class="menu-item reveal-up"><div class="menu-item__left"><h4>Tagliolini di Mare</h4><p>Massa fresca, mix de frutos do mar, bisque de lagostim</p></div><span class="menu-item__price">R$ 89</span></div>
+              <div class="menu-item reveal-up delay-1"><div class="menu-item__left"><h4>Pappardelle ao Ragu</h4><p>Ragu de costela bovina 12h, parmesão DOP, gremolata</p></div><span class="menu-item__price">R$ 94</span></div>
+              <div class="menu-item reveal-up delay-2"><div class="menu-item__left"><h4>Risotto de Trufas</h4><p>Arroz arbóreo, trufa negra, parmesão 36 meses, manteiga de trufa</p></div><span class="menu-item__price">R$ 118</span></div>
+              <div class="menu-item reveal-up delay-3"><div class="menu-item__left"><h4>Gnocchi di Patate</h4><p>Gnocchi artesanal, manteiga noisette, sálvia, amêndoas tostadas</p></div><span class="menu-item__price">R$ 72</span></div>
+            </div>
+          </div>
+
+          <!-- Sobremesas -->
+          <div class="menu__cat hidden" data-panel="sobremesas">
+            <div class="menu-list">
+              <div class="menu-item reveal-up"><div class="menu-item__left"><h4>Soufflé de Chocolate</h4><p>Chocolate 70%, coulis de framboesa, sorvete baunilha Madagascar</p></div><span class="menu-item__price">R$ 52</span></div>
+              <div class="menu-item reveal-up delay-1"><div class="menu-item__left"><h4>Crème Brûlée de Maracujá</h4><p>Creme de maracujá, caramelado na mesa, frutas vermelhas</p></div><span class="menu-item__price">R$ 42</span></div>
+              <div class="menu-item reveal-up delay-2"><div class="menu-item__left"><h4>Petit Gâteau de Goiaba</h4><p>Bolo quente de goiabada, sorvete de queijo coalho</p></div><span class="menu-item__price">R$ 46</span></div>
+              <div class="menu-item reveal-up delay-3"><div class="menu-item__left"><h4>Seleção de Queijos</h4><p>5 queijos artesanais, geleias sazonais, pão de mel, nozes</p></div><span class="menu-item__price">R$ 88</span></div>
+            </div>
+          </div>
+
+          <!-- Drinks -->
+          <div class="menu__cat hidden" data-panel="drinks">
+            <div class="menu-list">
+              <div class="menu-item reveal-up"><div class="menu-item__left"><h4>Brasa Sour</h4><p>Whisky defumado, mel de jataí, limão tahiti, clara de ovo, bitters</p></div><span class="menu-item__price">R$ 68</span></div>
+              <div class="menu-item reveal-up delay-1"><div class="menu-item__left"><h4>Mar de Coco</h4><p>Rum envelhecido, água de coco, cumaru, calda de especiarias</p></div><span class="menu-item__price">R$ 58</span></div>
+              <div class="menu-item reveal-up delay-2"><div class="menu-item__left"><h4>Negroni da Casa</h4><p>Gin artesanal, Campari, Vermute Rosso, twist de laranja</p></div><span class="menu-item__price">R$ 62</span></div>
+              <div class="menu-item reveal-up delay-3"><div class="menu-item__left"><h4>Caipirinha Clássica</h4><p>Cachaça premium envelhecida, limão-cravo, açúcar demerara</p></div><span class="menu-item__price">R$ 45</span></div>
+            </div>
+          </div>
+
+        </div><!-- /.menu__panel -->
+      </div>
+    </section>
+
+    <!-- ===== RESERVATION ===== -->
+    <section class="reservation" id="reserva" aria-labelledby="reserva-heading">
+      <div class="reservation__bg" aria-hidden="true">
+        <div class="res-bg__layer res-bg__layer--1"></div>
+        <div class="res-bg__layer res-bg__layer--2"></div>
+      </div>
+      <div class="container reservation__grid">
+
+        <!-- Left info -->
+        <div class="res__info reveal-left">
+          <p class="eyebrow eyebrow--light">Reserve sua Mesa</p>
+          <h2 class="section-title section-title--light" id="reserva-heading">
+            O primeiro passo<br/><em>para uma noite perfeita</em>
+          </h2>
+          <p class="res__info-body">
+            Reservas confirmadas em até 2 horas. Para grupos acima de 10 pessoas ou eventos privados, entre em contato diretamente.
+          </p>
+          <div class="res__contact-links">
+            <a href="https://wa.me/5521999999999" class="res__link" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              (21) 99999-9999
+            </a>
+            <a href="mailto:reservas@brasaemar.com.br" class="res__link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              reservas@brasaemar.com.br
+            </a>
+          </div>
+        </div>
+
+        <!-- Right form -->
+        <div class="res__form-wrap reveal-right">
+          <form class="res__form" id="reservationForm" novalidate aria-label="Formulário de reserva">
+            <div class="form-row">
+              <div class="fgroup">
+                <input type="text" id="res-nome" name="nome" class="finput" placeholder=" " required autocomplete="name"/>
+                <label for="res-nome" class="flabel">Nome completo</label>
+                <span class="ferror">Informe seu nome.</span>
+              </div>
+              <div class="fgroup">
+                <input type="tel" id="res-tel" name="telefone" class="finput" placeholder=" " required autocomplete="tel"/>
+                <label for="res-tel" class="flabel">Telefone / WhatsApp</label>
+                <span class="ferror">Informe seu telefone.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="fgroup">
+                <input type="date" id="res-data" name="data" class="finput finput--date" required/>
+                <label for="res-data" class="flabel flabel--date">Data</label>
+                <span class="ferror">Selecione uma data.</span>
+              </div>
+              <div class="fgroup fgroup--select">
+                <select id="res-hora" name="horario" class="finput fselect" required>
+                  <option value="" disabled selected></option>
+                  <option>12:00</option><option>12:30</option>
+                  <option>13:00</option><option>13:30</option>
+                  <option>19:00</option><option>19:30</option>
+                  <option>20:00</option><option>20:30</option>
+                  <option>21:00</option><option>21:30</option>
+                  <option>22:00</option>
+                </select>
+                <label for="res-hora" class="flabel">Horário</label>
+                <div class="fselect-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div>
+                <span class="ferror">Selecione um horário.</span>
+              </div>
+            </div>
+
+            <div class="fgroup fgroup--select">
+              <select id="res-pessoas" name="pessoas" class="finput fselect" required>
+                <option value="" disabled selected></option>
+                <option>1 pessoa</option><option>2 pessoas</option>
+                <option>3 pessoas</option><option>4 pessoas</option>
+                <option>5 pessoas</option><option>6 pessoas</option>
+                <option>7–10 pessoas</option><option>Acima de 10</option>
+              </select>
+              <label for="res-pessoas" class="flabel">Número de pessoas</label>
+              <div class="fselect-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div>
+              <span class="ferror">Informe o número de pessoas.</span>
+            </div>
+
+            <div class="fgroup">
+              <textarea id="res-obs" name="observacoes" class="finput ftextarea" placeholder=" " rows="3"></textarea>
+              <label for="res-obs" class="flabel">Observações (opcional)</label>
+            </div>
+
+            <button type="submit" class="btn btn--gold btn--full res__submit">
+              <span class="res__submit-text">Reservar Agora</span>
+              <span class="res__submit-loader" aria-hidden="true"></span>
+              <svg class="res__submit-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+
+            <div class="form-success" id="resSuccess" role="status" aria-live="polite">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="20 6 9 17 4 12"/></svg>
+              <div>
+                <strong>Reserva solicitada com sucesso!</strong>
+                <span>Confirmaremos seu horário em breve.</span>
+              </div>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials" id="depoimentos" aria-labelledby="test-heading">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Depoimentos</p>
+          <h2 class="section-title" id="test-heading">
+            Histórias que<br/><em>nos motivam</em>
+          </h2>
+        </header>
+
+        <div class="test__grid">
+
+          <article class="test-card reveal-up delay-1">
+            <div class="test-card__top">
+              <div class="test-avatar test-avatar--1" aria-hidden="true">M</div>
+              <div class="test-card__meta">
+                <strong>Mariana Figueiredo</strong>
+                <span>Designer, Rio de Janeiro</span>
+              </div>
+              <div class="test-card__stars" aria-label="5 estrelas">★★★★★</div>
+            </div>
+            <blockquote>
+              "Comemorei meu aniversário no Brasa & Mar e a noite ficou marcada na memória de todos. A Picanha Wagyu foi uma revelação — nunca entendi que um pedaço de carne pudesse ser tão complexo. O serviço é impecável, sem ser formal demais. A carta de vinhos é generosa e bem orientada pelo sommelier."
+            </blockquote>
+            <div class="test-card__tag">Jantar de Aniversário</div>
+          </article>
+
+          <article class="test-card test-card--featured reveal-up delay-2">
+            <div class="test-card__quote" aria-hidden="true">"</div>
+            <div class="test-card__top">
+              <div class="test-avatar test-avatar--2" aria-hidden="true">T</div>
+              <div class="test-card__meta">
+                <strong>Thomas Beaumont</strong>
+                <span>Viajante, França</span>
+              </div>
+              <div class="test-card__stars" aria-label="5 estrelas">★★★★★</div>
+            </div>
+            <blockquote>
+              "As a food critic visiting Rio for the first time, Brasa & Mar was the absolute highlight. The Tagliolini di Mare brought me to tears — I haven't had pasta that good outside of Naples. The Brasa Sour cocktail was inventive and perfectly balanced. This restaurant deserves every accolade it gets."
+            </blockquote>
+            <div class="test-card__tag">Crítico Gastronômico</div>
+          </article>
+
+          <article class="test-card reveal-up delay-3">
+            <div class="test-card__top">
+              <div class="test-avatar test-avatar--3" aria-hidden="true">C</div>
+              <div class="test-card__meta">
+                <strong>Carlos &amp; Beatriz Moura</strong>
+                <span>Empresários, São Paulo</span>
+              </div>
+              <div class="test-card__stars" aria-label="5 estrelas">★★★★★</div>
+            </div>
+            <blockquote>
+              "Usamos o salão privativo para um jantar de negócios com parceiros internacionais e o impacto foi imediato. O ambiente transmite exatamente a mensagem que queríamos — sofisticação sem arrogância. Fechamos o negócio naquela mesa. O Brasa & Mar foi peça fundamental daquele encontro."
+            </blockquote>
+            <div class="test-card__tag">Jantar de Negócios</div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="gallery" id="galeria" aria-labelledby="gallery-heading">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Galeria</p>
+          <h2 class="section-title" id="gallery-heading">
+            Onde cada detalhe<br/><em>conta uma história</em>
+          </h2>
+        </header>
+      </div>
+
+      <div class="gallery__grid">
+        <div class="gallery-item gallery-item--tall reveal-up delay-1">
+          <div class="gallery-art gallery-art--1"></div>
+          <div class="gallery-item__overlay"><span>Ambiente</span></div>
+        </div>
+        <div class="gallery-item reveal-up delay-2">
+          <div class="gallery-art gallery-art--2"></div>
+          <div class="gallery-item__overlay"><span>Brasa Wagyu</span></div>
+        </div>
+        <div class="gallery-item reveal-up delay-3">
+          <div class="gallery-art gallery-art--3"></div>
+          <div class="gallery-item__overlay"><span>Cocktails</span></div>
+        </div>
+        <div class="gallery-item gallery-item--wide reveal-up delay-1">
+          <div class="gallery-art gallery-art--4"></div>
+          <div class="gallery-item__overlay"><span>Salão Principal</span></div>
+        </div>
+        <div class="gallery-item reveal-up delay-2">
+          <div class="gallery-art gallery-art--5"></div>
+          <div class="gallery-item__overlay"><span>Frutos do Mar</span></div>
+        </div>
+        <div class="gallery-item reveal-up delay-3">
+          <div class="gallery-art gallery-art--6"></div>
+          <div class="gallery-item__overlay"><span>Sobremesas</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LOCATION ===== -->
+    <section class="location" id="localizacao" aria-labelledby="loc-heading">
+      <div class="container location__grid">
+
+        <!-- Map placeholder -->
+        <div class="location__map reveal-left">
+          <div class="map-art">
+            <div class="map-art__bg"></div>
+            <div class="map-art__grid-h" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="map-art__grid-v" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="map-art__pin">
+              <svg width="32" height="40" viewBox="0 0 32 40" fill="none" aria-hidden="true">
+                <path d="M16 0C7.163 0 0 7.163 0 16C0 24 16 40 16 40C16 40 32 24 32 16C32 7.163 24.837 0 16 0Z" fill="#D4AF37"/>
+                <circle cx="16" cy="16" r="6" fill="#111111"/>
+              </svg>
+              <div class="map-art__label">Brasa &amp; Mar</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Info -->
+        <div class="location__info reveal-right">
+          <p class="eyebrow">Onde Estamos</p>
+          <h2 class="section-title" id="loc-heading">
+            No coração<br/><em>do Rio de Janeiro</em>
+          </h2>
+
+          <ul class="loc__details">
+            <li class="loc-detail">
+              <div class="loc-detail__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Endereço</strong>
+                <span>Av. Atlântica, 3880 — Copacabana<br/>Rio de Janeiro — RJ, 22070-002</span>
+              </div>
+            </li>
+            <li class="loc-detail">
+              <div class="loc-detail__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <strong>Funcionamento</strong>
+                <span>Terça a Sábado: 12h – 15h | 19h – 23h<br/>Domingo: 12h – 16h (almoço especial)<br/>Segunda: Fechado</span>
+              </div>
+            </li>
+            <li class="loc-detail">
+              <div class="loc-detail__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 011 2.22 2 2 0 012.96 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Reservas &amp; Contato</strong>
+                <span>(21) 3333-4444 | (21) 99999-9999</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="loc__social">
+            <a href="https://instagram.com/brasaemar" class="loc-social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram Brasa e Mar">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              @brasaemar
+            </a>
+            <a href="https://wa.me/5521999999999" class="loc-social-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Brasa e Mar">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#inicio" class="navbar__logo footer__logo" aria-label="Brasa e Mar">
+            <span class="logo__icon">✦</span>
+            <div class="logo__wordmark">
+              <span class="logo__primary logo__primary--light">Brasa <em>&amp;</em> Mar</span>
+              <span class="logo__sub logo__sub--light">Rio de Janeiro</span>
+            </div>
+          </a>
+          <p class="footer__tagline">Gastronomia de excelência desde 2012.</p>
+          <a href="#reserva" class="btn btn--gold footer__res-btn">Reservar Mesa</a>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <div class="footer__col">
+            <strong>Cardápio</strong>
+            <ul>
+              <li><a href="#cardapio">Entradas</a></li>
+              <li><a href="#cardapio">Carnes</a></li>
+              <li><a href="#cardapio">Frutos do Mar</a></li>
+              <li><a href="#cardapio">Sobremesas</a></li>
+              <li><a href="#cardapio">Drinks</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <strong>Restaurante</strong>
+            <ul>
+              <li><a href="#sobre">Nossa História</a></li>
+              <li><a href="#galeria">Galeria</a></li>
+              <li><a href="#depoimentos">Depoimentos</a></li>
+              <li><a href="#localizacao">Localização</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <strong>Horários</strong>
+            <ul class="footer__hours">
+              <li><span>Ter – Sáb</span><span>12h–23h</span></li>
+              <li><span>Domingo</span><span>12h–16h</span></li>
+              <li><span>Segunda</span><span>Fechado</span></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2024 Brasa &amp; Mar. Todos os direitos reservados.</p>
+        <p class="footer__address">Av. Atlântica, 3880 — Copacabana, Rio de Janeiro</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING WHATSAPP ===== -->
+  <a
+    href="https://wa.me/5521999999999?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva."
+    class="wa-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Fale conosco no WhatsApp"
+  >
+    <div class="wa-float__pulse" aria-hidden="true"></div>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="wa-float__tip">Reservar agora</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
